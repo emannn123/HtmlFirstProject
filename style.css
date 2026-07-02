@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 30px;
+}
+.header{
+    grid-area: head;
+}
+.link{
+    grid-area: nav;
+}
+.grid-one{
+    grid-area: story1;
+}
+.grid-two{
+    grid-area: story2;
+}
+.grid-three{
+    grid-area: story3;
+}
+.grid-four{
+    grid-area: story4;
+}
+.grid-five{
+    grid-area: story5;
+}
+.container{
+   display: grid;
+  grid-template-areas:
+  "head head head"
+  "nav nav nav"
+    "story1 story2 story3"
+    "story4 story5 story5";
+}
+
+.title{
+    font-size: 30px;
+    font-style: italic;
+    font-weight: lighter;
+    text-align: center;
+}
+.link{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    padding: 25px;
+    border-top: 2px solid black ;
+    border-bottom: 2px solid black;
+    grid-area: nav;
+}
+
+.nav div{
+    text-align: center;
+    font-size: 18px;
+}
+
+.box{
+    border: 0.2px solid black;
+    padding: 20px;
+    height: 300px;
+}
+.box h2{
+    text-align: center;
+    font-style: italic;
+
+}
+.box p{
+    text-align: justify;
+}
+.box img{
+    object-fit: cover;
+    
+}
+.box-wide{
+    
+}
